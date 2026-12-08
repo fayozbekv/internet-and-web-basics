@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h3>HTML Task</h3>
+<h3>Date 08.01.2026 </h3>
+<h3> Task:Class activities</h3>
+
+<h1 style="color: blue;">Topic name : Cybersecurity Awareness </h1>
+
+<p style="text-align: left; color: green;">Phishing Attacks (Email Phishing): Phishing is the practice of sending fake emails to trick users into revealing information or clicking malicious links. Phishing accounted for 16% of initial access in the 2026 Verizon Data Breach Investigations Report (p. 12). Employees should learn how to spot phishing red flags like suspicious senders, generic greetings, urgent language, and unexpected attachments. Emphasize that cyber awareness topics must start with phishing awareness, since a single click on a fake email can lead to malware infections or data breaches.</p>
+
+<p style="text-align: center;color: yellow;">Spear Phishing (Targeted Phishing): Spear phishing is a more focused form of phishing where attackers tailor emails to a specific individual or organization. These messages often reference names, job roles, or projects to seem legitimate. For instance, a spear phishing email might appear to come from a colleague or business partner.Vishing involves fake phone calls where the attacker poses as someone trustworthy (IT helpdesk, bank officer, government agent, etc.) to extract information. Employees might receive calls from “tech support” asking for their login password or from a scammer pretending to be a colleague in distress. As part of security awareness training best practices, teach staff to never divulge passwords or sensitive data over the phone unless they initiated the call and can verify the recipient. Provide examples of common vishing scenarios, such as fake IRS/CRA tax officer calls or tech support scams, and encourage employees to report any suspicious calls.
+
+</p>
+
+
+
+<p style="text-align: right;color: red;">Smishing (SMS Phishing): Smishing is phishing via SMS text messages. Attackers send texts that appear to be from banks, delivery services, or IT support, often with a link to a malicious site. Train employees that the same caution they use with suspicious emails applies to text messages.Pretexting is a social engineering technique where the attacker invents a scenario (a “pretext”) to persuade the target to divulge information or perform an action. An example is a caller pretending to be a new vendor needing account details, or an email from “HR” asking you to update your information on a fraudulent site. Impersonation attack can also happen in person – like someone dressing as an IT repair technician to access a server room.</p>
+
+<h3>Output</h3>
+<ol>
+    <li>Item one</li>
+    <li>Item two</li>
+    <ol type="I">
+        <li> Sublist item one </li>
+        <li> Sublist item two </li>
+        <ol type="i">
+            <li> Sub-sub list item one </li>
+            <li> Sub-sub list item one </li>
+         </ol>
+    </ol>
+</ol>    
+
+<ul>
+    <li> One </li>
+    <li> Two </li>
+    <ul type="circle">
+        <li> Three </li>
+        <li> Four </li>
+        <ul type="square">
+            <li> Five </li>
+            <li> Six </li>
+         </ul> 
+     </ul>      
+ </ul>
+ 
+<table border=1>
+    <caption›Table Caption‹/caption>
+    <tr>
+        <th>Heading1</th>
+        <th>Heading2</th>
+    </tr>
+    <tr>
+        <td>Row1 Col1 Data</td>
+        <td>Row1 Col2 Data</td>
+   </tr>
+   <tr>
+        <td>Row2 Col1 Data</td>
+        <td>Row2 Co12 Data</td>
+   </tr>
+   </table>
+
+</body>
+</html>
